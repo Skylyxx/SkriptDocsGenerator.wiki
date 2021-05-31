@@ -1,0 +1,1 @@
+For additional help, please join SkriptDocsGenerator's [discord server](https://discord.gg/wUkgAjBWMc), or make an [issue](https://github.com/Skylyxx/SkriptDocsGenerator/issues/new).
