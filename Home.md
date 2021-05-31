@@ -1,6 +1,6 @@
 ## Welcome to the SkriptDocsGenerator wiki!
 
-Here you will find the information necessary for using of SkriptDocsGenerator
+Here you will find the information necessary to use SkriptDocsGenerator
 
 ### Sommary
 1. [**/skriptdocsgenerator** command](https://github.com/Skylyxx/SkriptDocsGenerator/wiki/The-skriptdocsgenerator-command)
